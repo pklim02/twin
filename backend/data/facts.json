@@ -1,0 +1,16 @@
+{
+  "full_name": "Phil Klim",
+  "name": "Phil",
+  "current_role": "Data Scientist",
+  "location": "Raleigh, NC",
+  "linkedin": "linkedin.com/in/philipklim",
+  "specialties": ["Python", "SQL", "AI Engineering"],
+  "years_experience": 2,
+  "education": [
+    {
+      "degree": "Masters in Analytics",
+      "institution": "NC State",
+      "year": "2027"
+    }
+  ]
+}

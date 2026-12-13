@@ -1,0 +1,46 @@
+PHILIP J. KLIM
+Klimphilip1@gmail.com | PhilKlim.com | Linkedin.com/in/philipklim | Github.com/pklim02
+EDUCATION
+Institute for Advanced Analytics, Raleigh, NC Graduation: May 2027
+M.S. in Advanced Analytics
+North Carolina State University, Raleigh, NC Graduation: December 2025
+B.S. in Business Administration, Honors Business Analytics and SCM & Ops
+Summa Cum Laude
+EXPERIENCE
+Technical Team Lead (SAS Institute Practicum Project) | NC State, Cary, NC August 2025 – December 2025
+• Led development of a prototype ETL ecosystem using Python, PostgreSQL, and n8n to digitize SAS Institute’s
+legacy product documentation, reducing processing time by 98% (from 10 hours to 10 minutes).
+• Conducted biweekly technical alignments with SAS stakeholders and delivered a foundational data product
+structured to support future RAG and agentic integration initiatives for incoming development teams.
+• Utilized Docling to parse and convert semi-structured PDF and Word documents into formatted JSON
+structures, establishing the digital baseline for downstream processing.
+• Built an automated pipeline using local LLMs via Ollama and Pydantic validation to parse JSON documents
+and extract key identifying terms.
+• Developed a Django web application that mapped these extracted terms into indexed PostgreSQL columns,
+enabling advanced filtering and instant document previews to eliminate manual file retrieval bottlenecks.
+Data Science & Analytics Intern | USA Flooring, Raleigh, NC May 2025 – December 2025
+• Secured $30,000 in supplier expansion funding by modeling and visualizing demographic and historical sales data
+with Pandas and Power BI to forecast new location performance and identify high-volume product lines.
+• Built an autonomous CrewAI workflow in Python that manipulated regional store sales and census data locally,
+calculated descriptive statistics, and used visualization functions to support the expansion funding initiative.
+• Managed a PostgreSQL database hosted on Google Cloud SQL that centralized multiple internal data sources
+and connected to Power BI to generate daily operational and sales reports.
+• Assisted in creating a Random Forest Classifier using Scikit-learn to predict showroom inventory turnover rates,
+evaluating high-level category performance and specific material attributes to optimize monthly product selection.
+• Built a RAG pipeline using LiteLLM and ChromaDB for a website chatbot prototype to help answer customer
+questions on flooring products and the installation process.
+• Designed automated n8n workflows integrated with the Apify platform to scrape and extract qualified B2B leads,
+accelerating market entry into adjacent cabinetry and outdoor living industries.
+IT Business Analyst Intern | NC State, Raleigh, NC November 2024 – December 2025
+• Mitigated systemic risks for a university-wide platform serving 30,000+ users by executing rigorous
+UAT and QA protocols, identifying 20+ critical defects before production deployment.
+• Translated high-level business goals into scalable technical specs and user stories in an Agile
+environment, reducing requirement delays and accelerating the development lifecycle.
+• Identified usability bottlenecks and wrote technical documentation for system enhancements that
+streamlined data entry and retrieval processes for end users.
+RELEVANT SKILLS
+• Languages and Databases: Python, SQL, R, PostgreSQL, ChromaDB
+• ML and AI: Scikit-learn, CrewAI, LiteLLM, and Ollama
+• Data Analytics and Visualization: Power BI and Excel
+• Cloud and Development Tools: GCP, Git, GitHub, Gemini CLI, Postman
+• Application & Automation Frameworks: Django, Pydantic, n8n, Apify, Docling
